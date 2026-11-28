@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Безопасность человека в интернете</title>
+    <meta name="description" content="Проектный сайт о правилах безопасного поведения в интернете: мошенничество, фишинг, пароли, личные данные.">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="header" id="top">
+    <div class="container header__inner">
+        <a class="logo" href="#top">
+            <span class="logo__icon">🛡</span>
+            <span class="logo__text">SafeNet<span>Проект по информационной безопасности</span></span>
+        </a>
+        <nav class="nav" id="nav">
+            <a href="#aktualnost">Актуальность</a>
+            <a href="#ugrozy">Угрозы</a>
+            <a href="#pravila">Правила</a>
+            <a href="#plakaty">Плакаты</a>
+            <a href="#test">Проверь себя</a>
+        </nav>
+        <button class="burger" id="burger" aria-label="Меню">
+            <span></span><span></span><span></span>
+        </button>
+    </div>
+</header>
+
+<section class="hero">
+    <div class="container hero__inner">
+        <div class="hero__text">
+            <p class="hero__tag">Индивидуальный проект · Информационная безопасность</p>
+            <h1>Безопасность человека<br>в интернете</h1>
+            <p class="hero__lead">Простые и понятные правила, которые защитят вас,
+            ваши деньги и личные данные от мошенников в сети.</p>
+            <div class="hero__actions">
+                <a href="#pravila" class="btn btn--primary">Правила безопасности</a>
+                <a href="#test" class="btn btn--ghost">Пройти тест</a>
+            </div>
+        </div>
+        <figure class="hero__img">
+            <img src="img/hero-lock.jpg" alt="Цифровой замок — символ кибербезопасности">
+            <figcaption>Цифровая защита данных — зона личной ответственности каждого пользователя</figcaption>
+        </figure>
+    </div>
+</section>
+
+<section class="section" id="aktualnost">
+    <div class="container">
+        <h2 class="section__title">Почему это актуально?</h2>
+        <p class="section__lead">Интернет стал частью повседневной жизни, но вместе с удобствами он принёс
+        и новые риски. Даже простое «да» в телефонной трубке может дать мошенникам возможность
+        оформить кредит на ваше имя.</p>
+        <div class="stats">
+            <div class="stat">
+                <div class="stat__num">7,4 <span>млрд ₽</span></div>
+                <p>уже украдено мошенниками у граждан в 2026 году — по данным Банка России</p>
+            </div>
+            <div class="stat">
+                <div class="stat__num">×2</div>
+                <p>выросло число киберпреступлений за последние 5 лет — по данным МВД</p>
+            </div>
+            <div class="stat">
+                <div class="stat__num">70<span>%</span></div>
+                <p>пользователей не могут отличить поддельный сайт от настоящего</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section section--dark" id="ugrozy">
+    <div class="container">
+        <h2 class="section__title">Основные угрозы в сети</h2>
+        <p class="section__lead">Чтобы защититься, нужно знать, как именно действуют злоумышленники.</p>
+
+        <div class="threat">
+            <figure class="threat__img">
+                <img src="img/phishing.jpg" alt="Иллюстрация фишинга: крючки вытягивают данные из ноутбука">
+                <figcaption>Фишинг: данные «выуживают» приманкой — письмом, ссылкой или «призом»</figcaption>
+            </figure>
+            <div class="threat__text">
+                <h3>1. Фишинг и поддельные сайты</h3>
+                <p>Мошенники создают точные копии сайтов банков, маркетплейсов и соцсетей. Перейдя по ссылке
+                из письма или сообщения, пользователь вводит логин и пароль — и отдаёт их преступникам.
+                Признаки подделки: странный адрес сайта, опечатки, навязчивое требование «срочно» ввести данные.</p>
+                <ul class="list-check">
+                    <li>Не переходите по ссылкам из незнакомых писем и СМС</li>
+                    <li>Проверяйте адрес сайта в адресной строке перед вводом данных</li>
+                    <li>Не вводите пароль, если вас «выкинуло» из аккаунта после перехода по ссылке</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="threat threat--rev">
+            <figure class="threat__img">
+                <img src="img/password-strong.jpg" alt="Иллюстрация: человек с ноутбуком на поле надёжного пароля">
+                <figcaption>Надёжный пароль — первая линия защиты аккаунта</figcaption>
+            </figure>
+            <div class="threat__text">
+                <h3>2. Слабые и повторные пароли</h3>
+                <p>Один подобранный пароль открывает злоумышленнику доступ ко всем аккаунтам, где он
+                используется повторно. Дата рождения, «123456» и кличка питомца подбираются за секунды.</p>
+                <ul class="list-check">
+                    <li>Пароль: не менее 12 символов, буквы разного регистра, цифры и знаки</li>
+                    <li>Уникальный пароль для каждого важного сервиса</li>
+                    <li>Храните пароли в менеджере, а не на листочке под клавиатурой</li>
+                    <li>Включайте двухфакторную аутентификацию везде, где это возможно</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="threat">
+            <figure class="threat__img">
+                <img src="img/verification.jpg" alt="Иллюстрация: экран входа с подтверждением и замком">
+                <figcaption>Верификация входа не позволит зайти в аккаунт даже с украденным паролем</figcaption>
+            </figure>
+            <div class="threat__text">
+                <h3>3. Телефонное мошенничество и социальная инженерия</h3>
+                <p>Звонящий представляется сотрудником банка, полиции или «службы безопасности» и под
+                предлогом «спасения денег» заставляет назвать код из СМС или перевести средства на
+                «безопасный счёт». Помните: банк никогда не просит коды, пароли и данные карты.</p>
+                <ul class="list-check">
+                    <li>Положите трубку и перезвоните в банк по номеру с официального сайта</li>
+                    <li>Код из СМС — это ключ от ваших денег. Его не спрашивают никогда</li>
+                    <li>«Безопасного счёта» не существует — это изобретение мошенников</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="threat threat--rev">
+            <figure class="threat__img">
+                <img src="img/password-icons.jpg" alt="Пиктограммы: пароль на смартфоне и ноутбуке">
+                <figcaption>Одинаковый пароль на всех устройствах — удобно мошеннику, опасно вам</figcaption>
+            </figure>
+            <div class="threat__text">
+                <h3>4. Публичный Wi-Fi и утечки личных данных</h3>
+                <p>Открытые сети в кафе, вокзалах и торговых центрах позволяют перехватить трафик.
+                Кроме того, личные данные (адрес, телефон, фото документов) нередко публикуются
+                сами пользователи, не задумываясь о последствиях.</p>
+                <ul class="list-check">
+                    <li>Не совершайте покупки и не заходите в банк через открытый Wi-Fi</li>
+                    <li>Используйте мобильный интернет для операций с деньгами</li>
+                    <li>Не публикуйте адрес, номера документов и график вашего отсутствия дома</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section" id="pravila">
+    <div class="container">
+        <h2 class="section__title">Золотые правила безопасности</h2>
+        <p class="section__lead">Десять коротких правил, которые закрывают большинство угроз.</p>
+        <div class="rules">
+            <div class="rule"><span>01</span><p>Не сообщайте никому коды из СМС, пароли и данные карты.</p></div>
+            <div class="rule"><span>02</span><p>Проверяйте адрес сайта перед вводом логина и пароля.</p></div>
+            <div class="rule"><span>03</span><p>Не переходите по ссылкам из незнакомых писем и сообщений.</p></div>
+            <div class="rule"><span>04</span><p>Используйте сложные уникальные пароли для каждого сервиса.</p></div>
+            <div class="rule"><span>05</span><p>Включайте двухфакторную аутентификацию.</p></div>
+            <div class="rule"><span>06</span><p>Не отвечайте на сообщения и звонки от незнакомцев с «выгодными предложениями».</p></div>
+            <div class="rule"><span>07</span><p>Общественный Wi-Fi — не для покупок и банковских операций.</p></div>
+            <div class="rule"><span>08</span><p>Не устанавливайте программы из непроверенных источников.</p></div>
+            <div class="rule"><span>09</span><p>Ограничьте доступ к личным данным и фото в соцсетях.</p></div>
+            <div class="rule"><span>10</span><p>Расскажите правила безопасности родителям и бабушкам с дедушками.</p></div>
+        </div>
+    </div>
+</section>
+
+<section class="section section--dark" id="plakaty">
+    <div class="container">
+        <h2 class="section__title">Плакаты по безопасности</h2>
+        <p class="section__lead">В проект включены памятки-плакаты, которые можно распечатать
+        и разместить в учебных кабинетах и дома.</p>
+        <div class="posters">
+            <figure class="poster">
+                <img src="img/plakat-sovety.jpg" alt="Плакат «Советы по безопасной работе в интернете»">
+                <figcaption><strong>«Советы по безопасной работе в интернете»</strong> —
+                памятка о паролях, личной информации, СМС-ловушках и безопасном Wi-Fi.</figcaption>
+            </figure>
+            <figure class="poster">
+                <img src="img/plakat-pravila.jpg" alt="Плакат «Правила безопасности в интернете»">
+                <figcaption><strong>«Правила безопасности в интернете»</strong> —
+                наглядное пособие для младших пользователей и их родителей.</figcaption>
+            </figure>
+        </div>
+    </div>
+</section>
+
+<section class="section" id="test">
+    <div class="container container--narrow">
+        <h2 class="section__title">Проверь себя</h2>
+        <p class="section__lead">Мини-тест из 5 вопросов — ответьте и узнайте, насколько вы готовы
+        противостоять мошенникам.</p>
+        <div class="quiz" id="quiz">
+            <div class="quiz__progress" id="quizProgress"></div>
+            <div class="quiz__card" id="quizCard"></div>
+            <div class="quiz__result" id="quizResult" hidden></div>
+        </div>
+    </div>
+</section>
+
+<footer class="footer">
+    <div class="container footer__inner">
+        <div>
+            <p class="footer__title">Безопасность человека в интернете</p>
+            <p>Проект по предметной области «Информационная безопасность».<br>
+            Исполнитель: студент группы ПП-26-1 Оганнисян Р.Б.<br>
+            Руководитель: Корнеева Н.В. · Магнитогорск, 2026</p>
+        </div>
+        <nav class="footer__nav">
+            <a href="#aktualnost">Актуальность</a>
+            <a href="#ugrozy">Угрозы</a>
+            <a href="#pravila">Правила</a>
+            <a href="#plakaty">Плакаты</a>
+            <a href="#test">Тест</a>
+        </nav>
+    </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
